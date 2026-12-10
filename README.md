@@ -22,6 +22,8 @@ Response course project.
 
 ## Overview
 
+<img src="assets/case-section-01.svg" alt="CASE OVERVIEW" width="100%"/>
+
 🔎 **Inside the investigation**
 
 This project walks through a full forensic examination workflow using
@@ -29,6 +31,8 @@ Autopsy, an open-source digital forensics platform, starting from case
 creation through evidence discovery and keyword-based investigation.
 
 ## Workflow
+
+<img src="assets/case-section-02.svg" alt="INVESTIGATION WORKFLOW" width="100%"/>
 
 | Stage | Investigation phase |
 | :---: | :--- |
@@ -57,6 +61,8 @@ creation through evidence discovery and keyword-based investigation.
 
 ## Skills Demonstrated
 
+<img src="assets/case-section-03.svg" alt="FORENSIC SKILLS" width="100%"/>
+
 ![Forensics](https://img.shields.io/badge/🔍_Digital-Forensics-C9A86A?style=flat-square&labelColor=39352C) ![Analysis](https://img.shields.io/badge/Evidence-Analysis-C9A86A?style=flat-square&labelColor=39352C)
 
 - Forensic case management and evidence source configuration
@@ -68,11 +74,15 @@ creation through evidence discovery and keyword-based investigation.
 
 ## Tool Used
 
+<img src="assets/case-section-04.svg" alt="AUTOPSY TOOLKIT" width="100%"/>
+
 <img src="https://img.shields.io/badge/Autopsy-Digital_Forensics-C9A86A?style=for-the-badge&logo=linux&logoColor=F5E8CF&labelColor=151515" alt="Autopsy digital forensics"/>
 
 - **Autopsy** (v4.21 / 4.22) — open-source digital forensics platform
 
 ## Files
+
+<img src="assets/case-section-05.svg" alt="EVIDENCE ARCHIVE" width="100%"/>
 
 > **Evidence archive:** 21 investigation screenshots, as documented below.
 
@@ -83,6 +93,6 @@ creation through evidence discovery and keyword-based investigation.
 
 ## Author
 
-👩‍💻
+<img src="assets/case-section-06.svg" alt="CASE EXAMINER" width="100%"/>
 
-Lubna Alamri
+**Lubna Alamri**
