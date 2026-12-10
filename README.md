@@ -1,12 +1,12 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=151515&height=150&section=header&text=DIGITAL%20FORENSICS&fontColor=C9A86A&fontSize=35&desc=CASE%20FILE%20%2F%20MOBILE%20DEVICE%20ANALYSIS&descSize=14&descAlignY=76" alt="Digital Forensics — Case File" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:151515,100:675332&height=150&section=header&text=DIGITAL%20FORENSICS&fontColor=C9A86A&fontSize=35&desc=CASE%20FILE%20%2F%20MOBILE%20DEVICE%20ANALYSIS&descSize=14&descAlignY=76" alt="Digital Forensics — Case File" width="100%"/>
 
 ![Case](https://img.shields.io/badge/CASE-MOBILE_DEVICE-C9A86A?style=for-the-badge&labelColor=151515)
 ![Tool](https://img.shields.io/badge/TOOL-AUTOPSY-C9A86A?style=for-the-badge&labelColor=151515)
 ![Course](https://img.shields.io/badge/COURSE-CYB_445-C9A86A?style=for-the-badge&labelColor=151515)
 
-[Case Overview](#overview) · [Investigation Workflow](#workflow) · [Skills](#skills-demonstrated) · [Evidence Archive](#files)
+[🔎 Case Overview](#overview) · [🧩 Investigation Workflow](#workflow) · [🛠️ Skills](#skills-demonstrated) · [🗂️ Evidence Archive](#files)
 
 </div>
 
@@ -22,6 +22,8 @@ Response course project.
 
 ## Overview
 
+🔎 **Inside the investigation**
+
 This project walks through a full forensic examination workflow using
 Autopsy, an open-source digital forensics platform, starting from case
 creation through evidence discovery and keyword-based investigation.
@@ -30,11 +32,11 @@ creation through evidence discovery and keyword-based investigation.
 
 | Stage | Investigation phase |
 | :---: | :--- |
-| 01 | Case creation |
-| 02 | Data source ingestion |
-| 03 | Evidence review |
-| 04 | Email & message analysis |
-| 05 | Keyword search |
+| 01 | 📁 Case creation |
+| 02 | 💾 Data source ingestion |
+| 03 | 🔍 Evidence review |
+| 04 | ✉️ Email & message analysis |
+| 05 | 🧩 Keyword search |
 
 
 1. **Case Creation** – Created a new case in Autopsy and configured case
@@ -55,6 +57,8 @@ creation through evidence discovery and keyword-based investigation.
 
 ## Skills Demonstrated
 
+![Forensics](https://img.shields.io/badge/🔍_Digital-Forensics-C9A86A?style=flat-square&labelColor=39352C) ![Analysis](https://img.shields.io/badge/Evidence-Analysis-C9A86A?style=flat-square&labelColor=39352C)
+
 - Forensic case management and evidence source configuration
 - File system and metadata analysis (MACB timestamps)
 - Recovered media/photo review
@@ -63,6 +67,8 @@ creation through evidence discovery and keyword-based investigation.
 - Chain-of-custody style documentation of findings
 
 ## Tool Used
+
+<img src="https://img.shields.io/badge/Autopsy-Digital_Forensics-C9A86A?style=for-the-badge&logo=linux&logoColor=F5E8CF&labelColor=151515" alt="Autopsy digital forensics"/>
 
 - **Autopsy** (v4.21 / 4.22) — open-source digital forensics platform
 
@@ -76,5 +82,7 @@ creation through evidence discovery and keyword-based investigation.
   search results.
 
 ## Author
+
+👩‍💻
 
 Lubna Alamri
