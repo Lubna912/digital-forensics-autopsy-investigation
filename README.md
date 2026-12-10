@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:151515,100:675332&height=150&section=header&text=DIGITAL%20FORENSICS&fontColor=C9A86A&fontSize=35&desc=CASE%20FILE%20%2F%20MOBILE%20DEVICE%20ANALYSIS&descSize=14&descAlignY=76" alt="Digital Forensics — Case File" width="100%"/>
+<img src="assets/forensic-scanner.svg" alt="Animated forensic evidence scanner" width="100%"/>
 
 ![Case](https://img.shields.io/badge/CASE-MOBILE_DEVICE-C9A86A?style=for-the-badge&labelColor=151515)
 ![Tool](https://img.shields.io/badge/TOOL-AUTOPSY-C9A86A?style=for-the-badge&labelColor=151515)
